@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { FaReact, FaNodeJs, FaGitAlt, FaGithub, FaFigma } from 'react-icons/fa';
+import { FaReact, FaNodeJs, FaGitAlt, FaGithub } from 'react-icons/fa';
 import { 
   SiHtml5, SiCss, SiJavascript, SiTailwindcss, SiBootstrap, 
   SiExpress, SiMongodb, SiMysql, SiPostman, SiC, SiCplusplus 
